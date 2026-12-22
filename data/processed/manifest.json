@@ -1,0 +1,30 @@
+{
+  "data_version": "2b63a923d7011ce1",
+  "source_hashes": {
+    "movies": "1e0584a8dd374120e4ed4f2b81f0d2bd0eb95a554708e4a350d00ed5c46d2825",
+    "credits": "9d0050599ff88d40366c4841204b1489862bca346bfa46c20b05a65d14508435"
+  },
+  "config": {
+    "data": {
+      "movies": "tmdb_5000_movies.csv",
+      "credits": "tmdb_5000_credits.csv",
+      "processed": "data/processed",
+      "expected_rows": 4803
+    },
+    "analysis": {
+      "minimum_votes": 50,
+      "smoothing": 50,
+      "comparison_minimum": 20,
+      "period_minimum": 10,
+      "person_minimum": 3
+    }
+  },
+  "rows": 4803,
+  "outputs": {
+    "movies": "83c3c89b2ddc3b30c0acf994bdf045503417d170bcc1b5b28c6fff2e3154d3fd",
+    "movie_genres": "5ff22d0cede6db6c47020944ccca454b13dbe8e6ace5b0482f7bffe5eec1b0bc",
+    "movie_countries": "86a095146794c06ad8a704638b946767d5351d274e063beabeaafff9e16db69d",
+    "movie_directors": "1be30664172d6ff5bce4c7c6b312ea23eff20fabe2a69cfa508ed334e2d2c1be",
+    "movie_cast": "e8c2ac7f18b221c5a5061ae1981b99be1f71457dc731de10840c762152320d72"
+  }
+}

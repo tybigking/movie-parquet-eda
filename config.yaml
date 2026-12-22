@@ -1,0 +1,11 @@
+data:
+  movies: tmdb_5000_movies.csv
+  credits: tmdb_5000_credits.csv
+  processed: data/processed
+  expected_rows: 4803
+analysis:
+  minimum_votes: 50
+  smoothing: 50
+  comparison_minimum: 20
+  period_minimum: 10
+  person_minimum: 3

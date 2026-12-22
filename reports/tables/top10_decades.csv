@@ -1,0 +1,5 @@
+﻿decade,count,score_count,mean_score,median_score,small_sample,trend_score
+1970,2,2,8.350000000000001,8.350000000000001,True,
+1990,5,5,8.32,8.3,True,
+2000,2,2,8.25,8.25,True,
+2010,1,1,8.3,8.3,True,

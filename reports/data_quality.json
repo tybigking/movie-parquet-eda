@@ -1,0 +1,115 @@
+{
+  "rows": 4803,
+  "movie_fields": 20,
+  "credits_fields": 4,
+  "missing_cells": {
+    "budget": 0,
+    "genres": 0,
+    "homepage": 3091,
+    "id": 0,
+    "keywords": 0,
+    "original_language": 0,
+    "original_title": 0,
+    "overview": 4,
+    "popularity": 0,
+    "production_companies": 0,
+    "production_countries": 0,
+    "release_date": 1,
+    "revenue": 0,
+    "runtime": 2,
+    "spoken_languages": 0,
+    "status": 0,
+    "tagline": 844,
+    "title": 0,
+    "vote_average": 0,
+    "vote_count": 0
+  },
+  "zero_counts": {
+    "budget": 1037,
+    "revenue": 1427,
+    "runtime": 35,
+    "popularity": 1,
+    "vote_average": 63,
+    "vote_count": 62
+  },
+  "invalid_numeric": {
+    "budget": 0,
+    "revenue": 0,
+    "runtime": 0,
+    "popularity": 0,
+    "vote_average": 0,
+    "vote_count": 0
+  },
+  "negative_counts": {
+    "budget": 0,
+    "revenue": 0,
+    "runtime": 0,
+    "popularity": 0,
+    "vote_average": 0,
+    "vote_count": 0
+  },
+  "empty_lists": {
+    "genres": 28,
+    "keywords": 412,
+    "production_companies": 351,
+    "production_countries": 174,
+    "spoken_languages": 86
+  },
+  "json_object_counts": {
+    "genres": 12160,
+    "keywords": 36194,
+    "production_companies": 13677,
+    "production_countries": 6436,
+    "spoken_languages": 6937
+  },
+  "matched_credits": 4803,
+  "unmatched_ids": [],
+  "extra_credits_ids": [],
+  "title_mismatch_ids": [],
+  "status_counts": {
+    "Released": 4795,
+    "Rumored": 5,
+    "Post Production": 3
+  },
+  "duplicate_titles_excess": 3,
+  "invalid_or_missing_dates": 1,
+  "missing_directors": 30,
+  "empty_cast": 43,
+  "empty_crew": 28,
+  "multi_director_movies": 308,
+  "unique_directors": 2578,
+  "unique_actors": 54588,
+  "cast_objects": 106257,
+  "crew_objects": 129581,
+  "relation_rows": {
+    "movies": 4803,
+    "movie_genres": 12160,
+    "movie_countries": 6436,
+    "movie_directors": 5166,
+    "movie_cast": 106084
+  },
+  "sample_flow": [
+    {
+      "step": "原始电影",
+      "remaining": 4803
+    },
+    {
+      "step": "已上映",
+      "remaining": 4795
+    },
+    {
+      "step": "已上映且有有效评分",
+      "remaining": 4733
+    },
+    {
+      "step": "再要求至少 50 票",
+      "remaining": 3652
+    },
+    {
+      "step": "再要求有效上映日期（模型样本）",
+      "remaining": 3652
+    }
+  ],
+  "date_min": "1916-09-04",
+  "date_max": "2017-02-03"
+}

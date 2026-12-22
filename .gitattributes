@@ -1,0 +1,13 @@
+*.csv -text
+*.md text eol=lf
+*.py text eol=lf
+*.yaml text eol=lf
+*.toml text eol=lf
+*.txt text eol=lf
+.gitattributes text eol=lf
+.gitignore text eol=lf
+# Normalize generated tables; preserve spaces inside source person-name fields.
+reports/*.csv text eol=lf whitespace=-blank-at-eol
+reports/tables/*.csv text eol=lf whitespace=-blank-at-eol
+# Standalone Plotly bundle is generated and contains vendored JavaScript.
+reports/analysis.html -diff
