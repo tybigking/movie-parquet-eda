@@ -1,0 +1,120 @@
+{
+  "data_version": "bb3bf0f543a0907f",
+  "selected_candidate": "ridge-people-10.0",
+  "selected_model": "Ridge + 人物",
+  "selection_rule": "开发集三组扩展时间验证的平均 MAE 最小；测试集不参与模型选择",
+  "model_samples": 3652,
+  "development_rows": 2921,
+  "test_rows": 731,
+  "development_start": "1916-09-04",
+  "development_end": "2011-12-22",
+  "test_start": "2011-12-24",
+  "test_end": "2016-09-16",
+  "candidate_parameters": [
+    {
+      "family": "均值基准",
+      "name": "mean"
+    },
+    {
+      "family": "Ridge",
+      "name": "ridge-1.0",
+      "alpha": 1.0
+    },
+    {
+      "family": "Ridge",
+      "name": "ridge-10.0",
+      "alpha": 10.0
+    },
+    {
+      "family": "Ridge",
+      "name": "ridge-100.0",
+      "alpha": 100.0
+    },
+    {
+      "family": "随机森林",
+      "name": "forest-4-12",
+      "leaf": 4,
+      "depth": 12,
+      "estimators": 160
+    },
+    {
+      "family": "随机森林",
+      "name": "forest-8-None",
+      "leaf": 8,
+      "depth": null,
+      "estimators": 160
+    },
+    {
+      "family": "Ridge + 人物",
+      "name": "ridge-people-10.0",
+      "alpha": 10.0,
+      "people": true
+    },
+    {
+      "family": "Ridge + 人物",
+      "name": "ridge-people-100.0",
+      "alpha": 100.0,
+      "people": true
+    }
+  ],
+  "input_columns": [
+    "budget_log",
+    "runtime_clean",
+    "release_year",
+    "month_sin",
+    "month_cos",
+    "budget_missing",
+    "runtime_missing",
+    "original_language",
+    "genre_ids",
+    "country_codes",
+    "director_ids",
+    "top_cast_ids"
+  ],
+  "target": "vote_average",
+  "seed": 42,
+  "selected_metrics": {
+    "model": "Ridge + 人物",
+    "candidate": "ridge-people-10.0",
+    "selected": true,
+    "cv_MAE": 0.5330658818831028,
+    "cv_MAE_std": 0.02369875381954492,
+    "MAE": 0.5770439600938365,
+    "RMSE": 0.7194653883658727,
+    "R2": 0.2626537955478373,
+    "train_rows": 2921,
+    "test_rows": 731
+  },
+  "baseline_metrics": {
+    "model": "均值基准",
+    "candidate": "mean",
+    "selected": false,
+    "cv_MAE": 0.6870595053416831,
+    "cv_MAE_std": 0.05515848696094694,
+    "MAE": 0.6786523457897923,
+    "RMSE": 0.8455103659552768,
+    "R2": -0.01833227825606709,
+    "train_rows": 2921,
+    "test_rows": 731
+  },
+  "MAE_improvement_over_baseline": 0.10160838569595576,
+  "raw_metrics": {
+    "MAE": 0.5770439600938365,
+    "RMSE": 0.7194653883658727,
+    "R2": 0.2626537955478373
+  },
+  "clipped_metrics": {
+    "MAE": 0.5770439600938365,
+    "RMSE": 0.7194653883658727,
+    "R2": 0.2626537955478373
+  },
+  "feature_count": 1311,
+  "versions": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scikit-learn": "1.10.0",
+    "scipy": "1.18.1",
+    "joblib": "1.6.0"
+  },
+  "model_sha256": "1e9e2e49a0cc63f40c1ff7e456f421c6157586f82562c2dbe50bd01ef4900853"
+}

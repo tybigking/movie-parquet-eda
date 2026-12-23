@@ -1,0 +1,221 @@
+﻿mode,seed_id,seed_title,rank,movie_id,title,similarity,reason
+基础内容,19995,Avatar,1,76757,Jupiter Ascending,0.5095044493076804,共同类型：科幻、奇幻、动作；共同关键词：space、3d
+基础内容,19995,Avatar,2,54138,Star Trek Into Darkness,0.4848849471193803,共同类型：动作、冒险、科幻；共同关键词：futuristic、space、alien；简介内容有重合
+基础内容,19995,Avatar,3,1735,The Mummy: Tomb of the Dragon Emperor,0.471404520791032,共同类型：冒险、动作、奇幻
+基础内容,19995,Avatar,4,2135,The Time Machine,0.4446390699308689,共同类型：科幻、冒险、动作；共同关键词：future；简介内容有重合
+基础内容,19995,Avatar,5,49521,Man of Steel,0.4444444444444449,共同类型：动作、冒险、奇幻
+基础内容,19995,Avatar,6,76170,The Wolverine,0.4444444444444449,共同类型：动作、科幻、冒险
+基础内容,19995,Avatar,7,127585,X-Men: Days of Future Past,0.44444444444444475,共同类型：动作、冒险、奇幻
+基础内容,19995,Avatar,8,8536,Superman II,0.44444444444444475,共同类型：动作、冒险、奇幻
+基础内容,19995,Avatar,9,27549,Beastmaster 2: Through the Portal of Time,0.4444444444444447,共同类型：动作、冒险、奇幻
+基础内容,19995,Avatar,10,1452,Superman Returns,0.4444444444444447,共同类型：冒险、奇幻、动作
+基础内容,278,The Shawshank Redemption,1,119657,El Rey de Najayo,0.5526010504182918,共同类型：犯罪、剧情；简介内容有重合
+基础内容,278,The Shawshank Redemption,2,310706,Black Water Transit,0.545868621354106,共同类型：剧情、犯罪；简介内容有重合
+基础内容,278,The Shawshank Redemption,3,36334,Deadline - U.S.A.,0.5443310539518176,共同类型：犯罪、剧情
+基础内容,278,The Shawshank Redemption,4,14290,Better Luck Tomorrow,0.5443310539518176,共同类型：犯罪、剧情
+基础内容,278,The Shawshank Redemption,5,41894,Blood Done Sign My Name,0.5443310539518176,共同类型：剧情、犯罪
+基础内容,278,The Shawshank Redemption,6,263503,Water & Power,0.5443310539518176,共同类型：犯罪、剧情
+基础内容,278,The Shawshank Redemption,7,24424,Ajami,0.5443310539518174,共同类型：犯罪、剧情
+基础内容,278,The Shawshank Redemption,8,10734,Escape from Alcatraz,0.5099139602964866,共同类型：犯罪、剧情；共同关键词：prison、escape from prison；简介内容有重合
+基础内容,278,The Shawshank Redemption,9,97367,The Place Beyond the Pines,0.49789501223188926,共同类型：剧情、犯罪；共同关键词：corruption；简介内容有重合
+基础内容,278,The Shawshank Redemption,10,11699,The Bad Lieutenant: Port of Call - New Orleans,0.4891128164495927,共同类型：剧情、犯罪；共同关键词：police brutality；简介内容有重合
+基础内容,13,Forrest Gump,1,361505,Me You and Five Bucks,0.5582452488587079,共同类型：爱情、喜剧、剧情；简介内容有重合
+基础内容,13,Forrest Gump,2,24071,Mumford,0.5572251374769945,共同类型：喜剧、剧情、爱情；简介内容有重合
+基础内容,13,Forrest Gump,3,18701,Being Julia,0.5541141990394048,共同类型：喜剧、剧情、爱情；简介内容有重合
+基础内容,13,Forrest Gump,4,16186,Diary of a Mad Black Woman,0.5536426395023567,共同类型：喜剧、剧情、爱情；简介内容有重合
+基础内容,13,Forrest Gump,5,16643,Life or Something Like It,0.5525303340230074,共同类型：喜剧、剧情、爱情；简介内容有重合
+基础内容,13,Forrest Gump,6,96534,My Last Day Without You,0.5506101071927689,共同类型：喜剧、剧情、爱情；简介内容有重合
+基础内容,13,Forrest Gump,7,183894,Emma,0.548450179234803,共同类型：爱情、喜剧、剧情；简介内容有重合
+基础内容,13,Forrest Gump,8,25113,The Four Seasons,0.5468784167828565,共同类型：喜剧、剧情、爱情；简介内容有重合
+基础内容,13,Forrest Gump,9,37786,Sex and the City 2,0.5462290085906746,共同类型：喜剧、剧情、爱情；简介内容有重合
+基础内容,13,Forrest Gump,10,40794,Loose Cannons,0.5443310539518171,共同类型：喜剧、剧情、爱情
+基础内容,603,The Matrix,1,32740,Krrish,0.5443310539518171,共同类型：动作、科幻
+基础内容,603,The Matrix,2,8202,Æon Flux,0.536304320391618,共同类型：动作、科幻；共同关键词：martial arts、dystopia、cyberpunk；简介内容有重合
+基础内容,603,The Matrix,3,604,The Matrix Reloaded,0.5168691821845862,共同类型：动作、科幻；共同关键词：saving the world、artificial intelligence、man vs machine；简介内容有重合
+基础内容,603,The Matrix,4,2048,"I, Robot",0.5112597549225504,共同类型：动作、科幻；共同关键词：artificial intelligence、man vs machine、dystopia
+基础内容,603,The Matrix,5,1705,Battle for the Planet of the Apes,0.4958262529841659,共同类型：动作、科幻；共同关键词：dystopia；简介内容有重合
+基础内容,603,The Matrix,6,1103,Escape from New York,0.4889879847631817,共同类型：科幻、动作；共同关键词：dystopia、cyberpunk
+基础内容,603,The Matrix,7,10350,Wing Commander,0.485037720654261,共同类型：动作、科幻；共同关键词：fight；简介内容有重合
+基础内容,603,The Matrix,8,865,The Running Man,0.48184268890064236,共同类型：动作、科幻；共同关键词：dystopia；简介内容有重合
+基础内容,603,The Matrix,9,2789,The Chronicles of Riddick,0.4817122440694409,共同类型：动作、科幻；共同关键词：dystopia
+基础内容,603,The Matrix,10,97020,RoboCop,0.47594148386188,共同类型：动作、科幻；共同关键词：dystopia
+基础内容,862,Toy Story,1,10193,Toy Story 3,0.6052753477256225,共同类型：动画、家庭、喜剧；共同关键词：toy、toy comes to life；简介内容有重合
+基础内容,862,Toy Story,2,863,Toy Story 2,0.5871243351152077,共同类型：动画、喜剧、家庭；共同关键词：friendship、toy comes to life；简介内容有重合
+基础内容,862,Toy Story,3,40688,Meet the Deedles,0.5443310539518177,共同类型：动画、喜剧、家庭
+基础内容,862,Toy Story,4,585,"Monsters, Inc.",0.4936249583354612,共同类型：动画、喜剧、家庭；共同关键词：rivalry；简介内容有重合
+基础内容,862,Toy Story,5,16508,Doug's 1st Movie,0.4814814814814819,共同类型：动画、家庭、喜剧；共同关键词：friendship
+基础内容,862,Toy Story,6,294512,Alpha and Omega: The Legend of the Saw Tooth Cave,0.4714045207910319,共同类型：家庭、动画、喜剧
+基础内容,862,Toy Story,7,175574,Free Birds,0.4705918992669095,共同类型：动画、喜剧、家庭；简介内容有重合
+基础内容,862,Toy Story,8,76706,Christmas Mail,0.4505014715582101,共同类型：喜剧、家庭；简介内容有重合
+基础内容,862,Toy Story,9,7518,Over the Hedge,0.44956404860298194,共同类型：喜剧、动画、家庭；简介内容有重合
+基础内容,862,Toy Story,10,9513,Garfield: A Tail of Two Kitties,0.4495375761115043,共同类型：动画、喜剧、家庭；简介内容有重合
+基础内容,122,The Lord of the Rings: The Return of the King,1,121,The Lord of the Rings: The Two Towers,0.6326726866071359,共同类型：冒险、奇幻、动作；共同关键词：elves、orcs、middle-earth (tolkien)；简介内容有重合
+基础内容,122,The Lord of the Rings: The Return of the King,2,120,The Lord of the Rings: The Fellowship of the Ring,0.5966868027196555,共同类型：冒险、奇幻、动作；共同关键词：elves、orcs、middle-earth (tolkien)；简介内容有重合
+基础内容,122,The Lord of the Rings: The Return of the King,3,122917,The Hobbit: The Battle of the Five Armies,0.5607468431273325,共同类型：动作、冒险、奇幻；共同关键词：elves、orcs、middle-earth (tolkien)；简介内容有重合
+基础内容,122,The Lord of the Rings: The Return of the King,4,1735,The Mummy: Tomb of the Dragon Emperor,0.5443310539518172,共同类型：冒险、动作、奇幻
+基础内容,122,The Lord of the Rings: The Return of the King,5,68735,Warcraft,0.5239031925527464,共同类型：动作、冒险、奇幻；共同关键词：elves、orcs、sword and sorcery；简介内容有重合
+基础内容,122,The Lord of the Rings: The Return of the King,6,49051,The Hobbit: An Unexpected Journey,0.5195687538627329,共同类型：冒险、奇幻、动作；共同关键词：elves、orcs、middle-earth (tolkien)；简介内容有重合
+基础内容,122,The Lord of the Rings: The Return of the King,7,57158,The Hobbit: The Desolation of Smaug,0.4879705782985813,共同类型：冒险、奇幻；共同关键词：elves、orcs、sword and sorcery；简介内容有重合
+基础内容,122,The Lord of the Rings: The Return of the King,8,9387,Conan the Barbarian,0.48734552796902375,共同类型：冒险、奇幻、动作；共同关键词：sword and sorcery；简介内容有重合
+基础内容,122,The Lord of the Rings: The Return of the King,9,9626,Red Sonja,0.47697444687606216,共同类型：冒险、奇幻、动作；共同关键词：sword and sorcery
+基础内容,122,The Lord of the Rings: The Return of the King,10,1911,The 13th Warrior,0.4731332099719069,共同类型：冒险、奇幻、动作；共同关键词：war
+基础内容,674,Harry Potter and the Goblet of Fire,1,672,Harry Potter and the Chamber of Secrets,0.6633678794852738,共同类型：冒险、奇幻、家庭；共同关键词：magic、broom、sorcerer's apprentice；简介内容有重合
+基础内容,674,Harry Potter and the Goblet of Fire,2,673,Harry Potter and the Prisoner of Azkaban,0.6367030221890178,共同类型：冒险、奇幻、家庭；共同关键词：magic、broom、sorcerer's apprentice；简介内容有重合
+基础内容,674,Harry Potter and the Goblet of Fire,3,767,Harry Potter and the Half-Blood Prince,0.6186008956700022,共同类型：冒险、奇幻、家庭；共同关键词：magic、broom、school of witchcraft；简介内容有重合
+基础内容,674,Harry Potter and the Goblet of Fire,4,675,Harry Potter and the Order of the Phoenix,0.6054030832263254,共同类型：冒险、奇幻、家庭；共同关键词：magic、dying and death、broom；简介内容有重合
+基础内容,674,Harry Potter and the Goblet of Fire,5,671,Harry Potter and the Philosopher's Stone,0.5893809089098087,共同类型：冒险、奇幻、家庭；共同关键词：magic、broom、chosen one；简介内容有重合
+基础内容,674,Harry Potter and the Goblet of Fire,6,68728,Oz: The Great and Powerful,0.5084744320801581,共同类型：奇幻、冒险、家庭；共同关键词：magic、wizard；简介内容有重合
+基础内容,674,Harry Potter and the Goblet of Fire,7,76285,Percy Jackson: Sea of Monsters,0.48121492477586014,共同类型：冒险、家庭、奇幻；共同关键词：based on young adult novel；简介内容有重合
+基础内容,674,Harry Potter and the Goblet of Fire,8,32657,Percy Jackson & the Olympians: The Lightning Thief,0.4808140928171098,共同类型：冒险、奇幻、家庭；共同关键词：based on young adult novel
+基础内容,674,Harry Potter and the Goblet of Fire,9,266647,Pan,0.48027036282366337,共同类型：冒险、家庭、奇幻；共同关键词：magic；简介内容有重合
+基础内容,674,Harry Potter and the Goblet of Fire,10,257932,Dragon Nest: Warriors' Dawn,0.4798317693592618,共同类型：冒险、家庭、奇幻；简介内容有重合
+基础内容,497,The Green Mile,1,44603,Hereafter,0.4674669600156006,共同类型：剧情、奇幻；简介内容有重合
+基础内容,497,The Green Mile,2,36334,Deadline - U.S.A.,0.45491725491739615,共同类型：犯罪、剧情；简介内容有重合
+基础内容,497,The Green Mile,3,119657,El Rey de Najayo,0.4543435203608374,共同类型：犯罪、剧情；简介内容有重合
+基础内容,497,The Green Mile,4,14290,Better Luck Tomorrow,0.45289339617494134,共同类型：犯罪、剧情；简介内容有重合
+基础内容,497,The Green Mile,5,263503,Water & Power,0.45061554647561236,共同类型：犯罪、剧情；简介内容有重合
+基础内容,497,The Green Mile,6,1427,Perfume: The Story of a Murderer,0.4493913802307648,共同类型：犯罪、奇幻、剧情；简介内容有重合
+基础内容,497,The Green Mile,7,24424,Ajami,0.44882833680486,共同类型：犯罪、剧情；简介内容有重合
+基础内容,497,The Green Mile,8,310706,Black Water Transit,0.44712322516641334,共同类型：剧情、犯罪；简介内容有重合
+基础内容,497,The Green Mile,9,41894,Blood Done Sign My Name,0.44444444444444453,共同类型：剧情、犯罪
+基础内容,497,The Green Mile,10,21612,The Funeral,0.41230399041195154,共同类型：犯罪、剧情；共同关键词：great depression、1930s
+基础内容,10764,Quantum of Solace,1,206647,Spectre,0.5454076422337462,共同类型：动作、冒险、犯罪；共同关键词：secret agent、british secret service；简介内容有重合
+基础内容,10764,Quantum of Solace,2,37724,Skyfall,0.5027303701934969,共同类型：动作、冒险、惊悚；共同关键词：secret agent、british secret service；简介内容有重合
+基础内容,10764,Quantum of Solace,3,36670,Never Say Never Again,0.4851963208404988,共同类型：冒险、动作、惊悚；共同关键词：british secret service；简介内容有重合
+基础内容,10764,Quantum of Solace,4,36669,Die Another Day,0.481933407848889,共同类型：冒险、动作、惊悚；共同关键词：british secret service；简介内容有重合
+基础内容,10764,Quantum of Solace,5,699,For Your Eyes Only,0.47965610551543375,共同类型：冒险、动作、惊悚；共同关键词：undercover、british secret service；简介内容有重合
+基础内容,10764,Quantum of Solace,6,389425,Code of Honor,0.47854334912328594,共同类型：动作、犯罪、惊悚；简介内容有重合
+基础内容,10764,Quantum of Solace,7,700,Octopussy,0.47652548456885296,共同类型：冒险、动作、惊悚；共同关键词：british secret service；简介内容有重合
+基础内容,10764,Quantum of Solace,8,9625,The Glimmer Man,0.47616114116608116,共同类型：动作、冒险、犯罪；共同关键词：secret agent；简介内容有重合
+基础内容,10764,Quantum of Solace,9,13807,Exiled,0.4714045207910319,共同类型：动作、犯罪、惊悚
+基础内容,10764,Quantum of Solace,10,21610,Nighthawks,0.4714045207910319,共同类型：动作、犯罪、惊悚
+基础内容,550,Fight Club,1,158895,This Is Martin Bonner,0.5628416945131116,共同类型：剧情；简介内容有重合
+基础内容,550,Fight Club,2,116584,Valley of the Heart's Delight,0.5619655273719232,共同类型：剧情；简介内容有重合
+基础内容,550,Fight Club,3,43610,The Valley of Decision,0.5543038173806538,共同类型：剧情；简介内容有重合
+基础内容,550,Fight Club,4,52790,The Basket,0.5505038596745183,共同类型：剧情；简介内容有重合
+基础内容,550,Fight Club,5,408429,Perfect Cowboy,0.5499992532966933,共同类型：剧情；简介内容有重合
+基础内容,550,Fight Club,6,253253,Animals,0.5490024115244341,共同类型：剧情；简介内容有重合
+基础内容,550,Fight Club,7,13889,Madadayo,0.5486546965110156,共同类型：剧情；简介内容有重合
+基础内容,550,Fight Club,8,125263,Broken Vessels,0.5477242450037013,共同类型：剧情；简介内容有重合
+基础内容,550,Fight Club,9,115872,The Chambermaid on the Titanic,0.5477030929694239,共同类型：剧情；简介内容有重合
+基础内容,550,Fight Club,10,64499,Quinceañera,0.5476156765574238,共同类型：剧情；简介内容有重合
+基础内容,12,Finding Nemo,1,13682,Pooh's Heffalump Movie,0.5443310539518175,共同类型：动画、家庭
+基础内容,12,Finding Nemo,2,17710,Hey Arnold! The Movie,0.5443310539518174,共同类型：动画、家庭
+基础内容,12,Finding Nemo,3,51162,Winnie the Pooh,0.5425698401132207,共同类型：动画、家庭；共同关键词：aftercreditsstinger、duringcreditsstinger；简介内容有重合
+基础内容,12,Finding Nemo,4,14836,Coraline,0.5085944743544031,共同类型：动画、家庭；共同关键词：aftercreditsstinger、duringcreditsstinger
+基础内容,12,Finding Nemo,5,11802,Space Chimps,0.49490189994845274,共同类型：动画、家庭；共同关键词：aftercreditsstinger；简介内容有重合
+基础内容,12,Finding Nemo,6,14444,The Rugrats Movie,0.48664229534995485,共同类型：动画、家庭；共同关键词：aftercreditsstinger；简介内容有重合
+基础内容,12,Finding Nemo,7,62211,Monsters University,0.4784651353164331,共同类型：动画、家庭；共同关键词：aftercreditsstinger
+基础内容,12,Finding Nemo,8,38757,Tangled,0.4731728451673901,共同类型：动画、家庭；共同关键词：duringcreditsstinger；简介内容有重合
+基础内容,12,Finding Nemo,9,10527,Madagascar: Escape 2 Africa,0.46778244584491135,共同类型：家庭、动画；共同关键词：duringcreditsstinger
+基础内容,12,Finding Nemo,10,20352,Despicable Me,0.4659610185900411,共同类型：动画、家庭；共同关键词：duringcreditsstinger
+加入人物,19995,Avatar,1,679,Aliens,0.41106364374931686,共同类型：动作、科幻；共同关键词：space colony、space travel、alien；同导演：James Cameron；共同主要演员：Sigourney Weaver；简介内容有重合
+加入人物,19995,Avatar,2,2756,The Abyss,0.4098360655737704,共同类型：冒险、动作、科幻；同导演：James Cameron
+加入人物,19995,Avatar,3,54138,Star Trek Into Darkness,0.3904888954159362,共同类型：动作、冒险、科幻；共同关键词：futuristic、space、alien；共同主要演员：Zoe Saldana；简介内容有重合
+加入人物,19995,Avatar,4,76757,Jupiter Ascending,0.37586393801386225,共同类型：科幻、奇幻、动作；共同关键词：space、3d
+加入人物,19995,Avatar,5,218,The Terminator,0.35729433494200774,共同类型：动作、科幻；同导演：James Cameron；简介内容有重合
+加入人物,19995,Avatar,6,280,Terminator 2: Judgment Day,0.3532295964556148,共同类型：动作、科幻；同导演：James Cameron
+加入人物,19995,Avatar,7,118340,Guardians of the Galaxy,0.3346163528994875,共同类型：动作、科幻、冒险；共同关键词：space；共同主要演员：Zoe Saldana
+加入人物,19995,Avatar,8,18823,Clash of the Titans,0.33453775406299335,共同类型：冒险、奇幻、动作；共同关键词：3d；共同主要演员：Sam Worthington；简介内容有重合
+加入人物,19995,Avatar,9,2135,The Time Machine,0.32801242863752594,共同类型：科幻、冒险、动作；共同关键词：future；简介内容有重合
+加入人物,19995,Avatar,10,127585,X-Men: Days of Future Past,0.32786885245901637,共同类型：动作、冒险、奇幻
+加入人物,278,The Shawshank Redemption,1,497,The Green Mile,0.4383602048150165,共同类型：剧情、犯罪；同导演：Frank Darabont；简介内容有重合
+加入人物,278,The Shawshank Redemption,2,119657,El Rey de Najayo,0.3832964147633221,共同类型：犯罪、剧情；简介内容有重合
+加入人物,278,The Shawshank Redemption,3,378237,Amidst the Devil's Wings,0.38173222287591213,共同类型：剧情、犯罪
+加入人物,278,The Shawshank Redemption,4,310706,Black Water Transit,0.37862665179237315,共同类型：剧情、犯罪；简介内容有重合
+加入人物,278,The Shawshank Redemption,5,36334,Deadline - U.S.A.,0.37756016074551757,共同类型：犯罪、剧情
+加入人物,278,The Shawshank Redemption,6,14290,Better Luck Tomorrow,0.37756016074551757,共同类型：犯罪、剧情
+加入人物,278,The Shawshank Redemption,7,41894,Blood Done Sign My Name,0.37756016074551757,共同类型：剧情、犯罪
+加入人物,278,The Shawshank Redemption,8,263503,Water & Power,0.37756016074551757,共同类型：犯罪、剧情
+加入人物,278,The Shawshank Redemption,9,24424,Ajami,0.37756016074551746,共同类型：犯罪、剧情
+加入人物,278,The Shawshank Redemption,10,10734,Escape from Alcatraz,0.3761660362842934,共同类型：犯罪、剧情；共同关键词：prison、escape from prison；简介内容有重合
+加入人物,13,Forrest Gump,1,361505,Me You and Five Bucks,0.4794754494526906,共同类型：爱情、喜剧、剧情；简介内容有重合
+加入人物,13,Forrest Gump,2,24071,Mumford,0.3865037846910715,共同类型：喜剧、剧情、爱情；简介内容有重合
+加入人物,13,Forrest Gump,3,18701,Being Julia,0.3843459683988747,共同类型：喜剧、剧情、爱情；简介内容有重合
+加入人物,13,Forrest Gump,4,16186,Diary of a Mad Black Woman,0.3840188841854787,共同类型：喜剧、剧情、爱情；简介内容有重合
+加入人物,13,Forrest Gump,5,16643,Life or Something Like It,0.3832473642941692,共同类型：喜剧、剧情、爱情；简介内容有重合
+加入人物,13,Forrest Gump,6,96534,My Last Day Without You,0.3819154521325734,共同类型：喜剧、剧情、爱情；简介内容有重合
+加入人物,13,Forrest Gump,7,183894,Emma,0.38041727792206703,共同类型：爱情、喜剧、剧情；简介内容有重合
+加入人物,13,Forrest Gump,8,25113,The Four Seasons,0.3793270684260217,共同类型：喜剧、剧情、爱情；简介内容有重合
+加入人物,13,Forrest Gump,9,37786,Sex and the City 2,0.37887662441837305,共同类型：喜剧、剧情、爱情；简介内容有重合
+加入人物,13,Forrest Gump,10,40794,Loose Cannons,0.37756016074551746,共同类型：喜剧、剧情、爱情
+加入人物,603,The Matrix,1,604,The Matrix Reloaded,0.6435920196443671,共同类型：动作、科幻；共同关键词：saving the world、artificial intelligence、man vs machine；同导演：Lilly Wachowski、Lana Wachowski；共同主要演员：Keanu Reeves、Carrie-Anne Moss、Laurence Fishburne；简介内容有重合
+加入人物,603,The Matrix,2,605,The Matrix Revolutions,0.6068382889136222,共同类型：动作、科幻；共同关键词：saving the world、artificial intelligence、man vs machine；同导演：Lilly Wachowski、Lana Wachowski；共同主要演员：Keanu Reeves、Laurence Fishburne、Carrie-Anne Moss
+加入人物,603,The Matrix,3,7459,Speed Racer,0.4567354542261312,共同类型：动作、科幻；共同关键词：woman director；同导演：Lilly Wachowski、Lana Wachowski
+加入人物,603,The Matrix,4,76757,Jupiter Ascending,0.43436044828648734,共同类型：科幻、动作；共同关键词：woman director；同导演：Lilly Wachowski、Lana Wachowski；简介内容有重合
+加入人物,603,The Matrix,5,8202,Æon Flux,0.39563433471512793,共同类型：动作、科幻；共同关键词：martial arts、dystopia、cyberpunk；简介内容有重合
+加入人物,603,The Matrix,6,32740,Krrish,0.37756016074551746,共同类型：动作、科幻
+加入人物,603,The Matrix,7,2048,"I, Robot",0.3771588355986028,共同类型：动作、科幻；共同关键词：artificial intelligence、man vs machine、dystopia
+加入人物,603,The Matrix,8,1705,Battle for the Planet of the Apes,0.365773465316188,共同类型：动作、科幻；共同关键词：dystopia；简介内容有重合
+加入人物,603,The Matrix,9,1103,Escape from New York,0.36072884121874066,共同类型：科幻、动作；共同关键词：dystopia、cyberpunk
+加入人物,603,The Matrix,10,10350,Wing Commander,0.35781471195806136,共同类型：动作、科幻；共同关键词：fight；简介内容有重合
+加入人物,862,Toy Story,1,863,Toy Story 2,0.6626327062325299,共同类型：动画、喜剧、家庭；共同关键词：friendship、toy comes to life；同导演：John Lasseter；共同主要演员：Tom Hanks、Tim Allen；简介内容有重合
+加入人物,862,Toy Story,2,10193,Toy Story 3,0.5120883712729999,共同类型：动画、家庭、喜剧；共同关键词：toy、toy comes to life；共同主要演员：Tom Hanks、Tim Allen；简介内容有重合
+加入人物,862,Toy Story,3,920,Cars,0.42035370307465975,共同类型：动画、喜剧、家庭；共同关键词：friendship；同导演：John Lasseter
+加入人物,862,Toy Story,4,9487,A Bug's Life,0.40380917376611913,共同类型：动画、喜剧、家庭；同导演：John Lasseter；简介内容有重合
+加入人物,862,Toy Story,5,49013,Cars 2,0.39986189979597125,共同类型：动画、家庭、喜剧；同导演：John Lasseter
+加入人物,862,Toy Story,6,40688,Meet the Deedles,0.37756016074551757,共同类型：动画、喜剧、家庭
+加入人物,862,Toy Story,7,585,"Monsters, Inc.",0.36414955942779925,共同类型：动画、喜剧、家庭；共同关键词：rivalry；简介内容有重合
+加入人物,862,Toy Story,8,16508,Doug's 1st Movie,0.3551912568306012,共同类型：动画、家庭、喜剧；共同关键词：friendship
+加入人物,862,Toy Story,9,357441,Karachi se Lahore,0.3484722489928778,共同类型：家庭、喜剧
+加入人物,862,Toy Story,10,175574,Free Birds,0.3471579584755889,共同类型：动画、喜剧、家庭；简介内容有重合
+加入人物,122,The Lord of the Rings: The Return of the King,1,121,The Lord of the Rings: The Two Towers,0.7290208343823136,共同类型：冒险、奇幻、动作；共同关键词：elves、orcs、middle-earth (tolkien)；同导演：Peter Jackson；共同主要演员：Elijah Wood、Ian McKellen、Viggo Mortensen；简介内容有重合
+加入人物,122,The Lord of the Rings: The Return of the King,2,120,The Lord of the Rings: The Fellowship of the Ring,0.6696869856128609,共同类型：冒险、奇幻、动作；共同关键词：elves、orcs、middle-earth (tolkien)；同导演：Peter Jackson；共同主要演员：Elijah Wood、Ian McKellen；简介内容有重合
+加入人物,122,The Lord of the Rings: The Return of the King,3,122917,The Hobbit: The Battle of the Five Armies,0.6103870154218027,共同类型：动作、冒险、奇幻；共同关键词：elves、orcs、middle-earth (tolkien)；同导演：Peter Jackson；共同主要演员：Ian McKellen；简介内容有重合
+加入人物,122,The Lord of the Rings: The Return of the King,4,49051,The Hobbit: An Unexpected Journey,0.5800097364561146,共同类型：冒险、奇幻、动作；共同关键词：elves、orcs、middle-earth (tolkien)；同导演：Peter Jackson；共同主要演员：Ian McKellen；简介内容有重合
+加入人物,122,The Lord of the Rings: The Return of the King,5,57158,The Hobbit: The Desolation of Smaug,0.5566996069415766,共同类型：冒险、奇幻；共同关键词：elves、orcs、sword and sorcery；同导演：Peter Jackson；共同主要演员：Ian McKellen；简介内容有重合
+加入人物,122,The Lord of the Rings: The Return of the King,6,68735,Warcraft,0.3864859617192393,共同类型：动作、冒险、奇幻；共同关键词：elves、orcs、sword and sorcery；简介内容有重合
+加入人物,122,The Lord of the Rings: The Return of the King,7,254,King Kong,0.3825136612021859,共同类型：冒险、动作；同导演：Peter Jackson
+加入人物,122,The Lord of the Rings: The Return of the King,8,1735,The Mummy: Tomb of the Dragon Emperor,0.37756016074551757,共同类型：冒险、动作、奇幻
+加入人物,122,The Lord of the Rings: The Return of the King,9,274854,The Last Witch Hunter,0.3606557377049182,共同类型：奇幻、动作、冒险；共同主要演员：Elijah Wood
+加入人物,122,The Lord of the Rings: The Return of the King,10,9387,Conan the Barbarian,0.35951719276403393,共同类型：冒险、奇幻、动作；共同关键词：sword and sorcery；简介内容有重合
+加入人物,674,Harry Potter and the Goblet of Fire,1,672,Harry Potter and the Chamber of Secrets,0.5877304028989726,共同类型：冒险、奇幻、家庭；共同关键词：magic、broom、sorcerer's apprentice；共同主要演员：Daniel Radcliffe、Rupert Grint、Emma Watson；简介内容有重合
+加入人物,674,Harry Potter and the Goblet of Fire,2,673,Harry Potter and the Prisoner of Azkaban,0.5680596065328821,共同类型：冒险、奇幻、家庭；共同关键词：magic、broom、sorcerer's apprentice；共同主要演员：Daniel Radcliffe、Rupert Grint、Emma Watson；简介内容有重合
+加入人物,674,Harry Potter and the Goblet of Fire,3,767,Harry Potter and the Half-Blood Prince,0.5547055787729527,共同类型：冒险、奇幻、家庭；共同关键词：magic、broom、school of witchcraft；共同主要演员：Daniel Radcliffe、Rupert Grint、Emma Watson；简介内容有重合
+加入人物,674,Harry Potter and the Goblet of Fire,4,675,Harry Potter and the Order of the Phoenix,0.5449694876259782,共同类型：冒险、奇幻、家庭；共同关键词：magic、dying and death、broom；共同主要演员：Daniel Radcliffe、Rupert Grint、Emma Watson；简介内容有重合
+加入人物,674,Harry Potter and the Goblet of Fire,5,671,Harry Potter and the Philosopher's Stone,0.5331498508351048,共同类型：冒险、奇幻、家庭；共同关键词：magic、broom、chosen one；共同主要演员：Daniel Radcliffe、Rupert Grint、Emma Watson；简介内容有重合
+加入人物,674,Harry Potter and the Goblet of Fire,6,68728,Oz: The Great and Powerful,0.37510408923946104,共同类型：奇幻、冒险、家庭；共同关键词：magic、wizard；简介内容有重合
+加入人物,674,Harry Potter and the Goblet of Fire,7,76285,Percy Jackson: Sea of Monsters,0.35499461663792964,共同类型：冒险、家庭、奇幻；共同关键词：based on young adult novel；简介内容有重合
+加入人物,674,Harry Potter and the Goblet of Fire,8,32657,Percy Jackson & the Olympians: The Lightning Thief,0.3546989209306548,共同类型：冒险、奇幻、家庭；共同关键词：based on young adult novel
+加入人物,674,Harry Potter and the Goblet of Fire,9,266647,Pan,0.3542978086404075,共同类型：冒险、家庭、奇幻；共同关键词：magic；简介内容有重合
+加入人物,674,Harry Potter and the Goblet of Fire,10,9543,Prince of Persia: The Sands of Time,0.353229596455615,共同类型：冒险、奇幻；同导演：Mike Newell
+加入人物,497,The Green Mile,1,278,The Shawshank Redemption,0.4383602048150167,共同类型：剧情、犯罪；同导演：Frank Darabont；简介内容有重合
+加入人物,497,The Green Mile,2,1427,Perfume: The Story of a Murderer,0.3315182313177774,共同类型：犯罪、奇幻、剧情；简介内容有重合
+加入人物,497,The Green Mile,3,44603,Hereafter,0.32424551067838137,共同类型：剧情、奇幻；简介内容有重合
+加入人物,497,The Green Mile,4,36334,Deadline - U.S.A.,0.31554075529140263,共同类型：犯罪、剧情；简介内容有重合
+加入人物,497,The Green Mile,5,119657,El Rey de Najayo,0.3151428002053812,共同类型：犯罪、剧情；简介内容有重合
+加入人物,497,The Green Mile,6,14290,Better Luck Tomorrow,0.3141369617239037,共同类型：犯罪、剧情；简介内容有重合
+加入人物,497,The Green Mile,7,263503,Water & Power,0.31255699436325246,共同类型：犯罪、剧情；简介内容有重合
+加入人物,497,The Green Mile,8,378237,Amidst the Devil's Wings,0.31168305480812303,共同类型：剧情、犯罪
+加入人物,497,The Green Mile,9,24424,Ajami,0.31131734587052673,共同类型：犯罪、剧情；简介内容有重合
+加入人物,497,The Green Mile,10,310706,Black Water Transit,0.31013464240426813,共同类型：剧情、犯罪；简介内容有重合
+加入人物,10764,Quantum of Solace,1,45610,Machine Gun Preacher,0.44787718156866857,共同类型：动作、惊悚、犯罪；同导演：Marc Forster
+加入人物,10764,Quantum of Solace,2,206647,Spectre,0.4351367852544029,共同类型：动作、冒险、犯罪；共同关键词：secret agent、british secret service；共同主要演员：Daniel Craig；简介内容有重合
+加入人物,10764,Quantum of Solace,3,37724,Skyfall,0.4036535517820879,共同类型：动作、冒险、惊悚；共同关键词：secret agent、british secret service；共同主要演员：Daniel Craig；简介内容有重合
+加入人物,10764,Quantum of Solace,4,36557,Casino Royale,0.37894660868211344,共同类型：冒险、动作、惊悚；共同关键词：british secret service；共同主要演员：Daniel Craig；简介内容有重合
+加入人物,10764,Quantum of Solace,5,36670,Never Say Never Again,0.3579317120954499,共同类型：冒险、动作、惊悚；共同关键词：british secret service；简介内容有重合
+加入人物,10764,Quantum of Solace,6,36669,Die Another Day,0.3555246451344263,共同类型：冒险、动作、惊悚；共同关键词：british secret service；简介内容有重合
+加入人物,10764,Quantum of Solace,7,699,For Your Eyes Only,0.35384466800318887,共同类型：冒险、动作、惊悚；共同关键词：undercover、british secret service；简介内容有重合
+加入人物,10764,Quantum of Solace,8,700,Octopussy,0.3515351935343997,共同类型：冒险、动作、惊悚；共同关键词：british secret service；简介内容有重合
+加入人物,10764,Quantum of Solace,9,9625,The Glimmer Man,0.35126641561432204,共同类型：动作、冒险、犯罪；共同关键词：secret agent；简介内容有重合
+加入人物,10764,Quantum of Solace,10,36643,The World Is Not Enough,0.34567265794700985,共同类型：冒险、动作、惊悚；共同关键词：british secret service；简介内容有重合
+加入人物,550,Fight Club,1,37799,The Social Network,0.4928895687708137,共同类型：剧情；同导演：David Fincher；简介内容有重合
+加入人物,550,Fight Club,2,19615,Flying By,0.42906587798134516,共同类型：剧情；简介内容有重合
+加入人物,550,Fight Club,3,94072,Straight Out of Brooklyn,0.4048881650894581,共同类型：剧情
+加入人物,550,Fight Club,4,158895,This Is Martin Bonner,0.3903995539329644,共同类型：剧情；简介内容有重合
+加入人物,550,Fight Club,5,116584,Valley of the Heart's Delight,0.3897918248602513,共同类型：剧情；简介内容有重合
+加入人物,550,Fight Club,6,43610,The Valley of Decision,0.38447749190994845,共同类型：剧情；简介内容有重合
+加入人物,550,Fight Club,7,52790,The Basket,0.3818417564839816,共同类型：剧情；简介内容有重合
+加入人物,550,Fight Club,8,408429,Perfect Cowboy,0.38149175024468723,共同类型：剧情；简介内容有重合
+加入人物,550,Fight Club,9,253253,Animals,0.3808003185561227,共同类型：剧情；简介内容有重合
+加入人物,550,Fight Club,10,13889,Madadayo,0.38055913566676375,共同类型：剧情；简介内容有重合
+加入人物,12,Finding Nemo,1,10681,WALL·E,0.4918032786885246,共同类型：动画、家庭；同导演：Andrew Stanton
+加入人物,12,Finding Nemo,2,51162,Winnie the Pooh,0.40025643942778577,共同类型：动画、家庭；共同关键词：aftercreditsstinger、duringcreditsstinger；简介内容有重合
+加入人物,12,Finding Nemo,3,13682,Pooh's Heffalump Movie,0.37756016074551757,共同类型：动画、家庭
+加入人物,12,Finding Nemo,4,17710,Hey Arnold! The Movie,0.37756016074551757,共同类型：动画、家庭
+加入人物,12,Finding Nemo,5,14836,Coraline,0.37519264501554317,共同类型：动画、家庭；共同关键词：aftercreditsstinger、duringcreditsstinger
+加入人物,12,Finding Nemo,6,9487,A Bug's Life,0.3714193296486966,共同类型：动画、家庭；共同关键词：duringcreditsstinger；同导演：Andrew Stanton
+加入人物,12,Finding Nemo,7,11802,Space Chimps,0.3650915655357438,共同类型：动画、家庭；共同关键词：aftercreditsstinger；简介内容有重合
+加入人物,12,Finding Nemo,8,14444,The Rugrats Movie,0.3589984146024257,共同类型：动画、家庭；共同关键词：aftercreditsstinger；简介内容有重合
+加入人物,12,Finding Nemo,9,20653,Roadside Romeo,0.35651727908211034,共同类型：动画、家庭；简介内容有重合
+加入人物,12,Finding Nemo,10,62211,Monsters University,0.35296608343015556,共同类型：动画、家庭；共同关键词：aftercreditsstinger

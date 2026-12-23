@@ -1,0 +1,40 @@
+{
+  "data_version": "bb3bf0f543a0907f",
+  "seed_ids": [
+    19995,
+    278,
+    13,
+    603,
+    862,
+    122,
+    674,
+    497,
+    10764,
+    550,
+    12
+  ],
+  "modes": [
+    {
+      "mode": "基础内容",
+      "seeds": 11,
+      "candidate_movies": 4795,
+      "unique_recommended": 102,
+      "catalog_coverage": 0.021272158498435872,
+      "most_common_movie_count": 2,
+      "top_10_result_share": 0.16363636363636364,
+      "mean_list_diversity": 0.46819163656409835
+    },
+    {
+      "mode": "加入人物",
+      "seeds": 11,
+      "candidate_movies": 4795,
+      "unique_recommended": 101,
+      "catalog_coverage": 0.021063607924921793,
+      "most_common_movie_count": 2,
+      "top_10_result_share": 0.17272727272727273,
+      "mean_list_diversity": 0.6283979183647633
+    }
+  ],
+  "interpretation": "固定种子集合的内容检索诊断，不是用户级准确率或喜爱概率",
+  "index_sha256": "e4357eb1638917ae8d8a86aa78da0b4620f159511716c4c6f86b8d6b3cdfb88b"
+}

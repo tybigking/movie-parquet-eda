@@ -1,5 +1,5 @@
 {
-  "data_version": "2b63a923d7011ce1",
+  "data_version": "bb3bf0f543a0907f",
   "source_hashes": {
     "movies": "1e0584a8dd374120e4ed4f2b81f0d2bd0eb95a554708e4a350d00ed5c46d2825",
     "credits": "9d0050599ff88d40366c4841204b1489862bca346bfa46c20b05a65d14508435"
@@ -17,6 +17,45 @@
       "comparison_minimum": 20,
       "period_minimum": 10,
       "person_minimum": 3
+    },
+    "model": {
+      "seed": 42,
+      "development_fraction": 0.8,
+      "validation_folds": 3,
+      "minimum_votes": 50,
+      "ridge_alphas": [
+        1.0,
+        10.0,
+        100.0
+      ],
+      "person_ridge_alphas": [
+        10.0,
+        100.0
+      ],
+      "person_minimum_works": 3,
+      "forest_estimators": 160,
+      "forest_configs": [
+        {
+          "leaf": 4,
+          "depth": 12
+        },
+        {
+          "leaf": 8,
+          "depth": null
+        }
+      ],
+      "permutation_repeats": 5
+    },
+    "recommendation": {
+      "top_k": 10,
+      "text_features": 10000,
+      "weights": {
+        "genres": 2.0,
+        "keywords": 1.5,
+        "overview": 1.0,
+        "directors": 1.0,
+        "cast": 0.6
+      }
     }
   },
   "rows": 4803,

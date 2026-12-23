@@ -1,1 +1,1 @@
-"""MovieScope Parquet generation and exploratory data analysis."""
+"""MovieScope movie analysis, rating prediction and recommendation system."""

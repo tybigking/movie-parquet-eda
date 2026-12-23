@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-15",
+  "method": "Local AppTest server execution; warm median of 3 runs. Baseline: one warm run on the original UI. Excludes browser/network rendering; fewer initial charts are intentional.",
+  "cold_seconds": 1.8669,
+  "baseline_warm_seconds": {
+    "数据概览": 0.871,
+    "趋势与评分": 0.593,
+    "类型与人物": 0.368,
+    "评分预测": 0.718,
+    "电影推荐": 1.319
+  },
+  "optimized": {
+    "数据概览": {
+      "median_seconds": 0.0854,
+      "samples_seconds": [
+        0.0854,
+        0.0746,
+        0.0959
+      ],
+      "initial_charts": 2
+    },
+    "趋势与评分": {
+      "median_seconds": 0.1116,
+      "samples_seconds": [
+        0.1123,
+        0.1113,
+        0.1116
+      ],
+      "initial_charts": 2
+    },
+    "类型与人物": {
+      "median_seconds": 0.0694,
+      "samples_seconds": [
+        0.0694,
+        0.0785,
+        0.0651
+      ],
+      "initial_charts": 1
+    },
+    "评分预测": {
+      "median_seconds": 0.0256,
+      "samples_seconds": [
+        0.0298,
+        0.0256,
+        0.0235
+      ],
+      "initial_charts": 0
+    },
+    "电影推荐": {
+      "median_seconds": 0.0626,
+      "samples_seconds": [
+        0.0701,
+        0.0588,
+        0.0626
+      ],
+      "initial_charts": 0
+    }
+  },
+  "figure_json_bytes": {
+    "baseline_commit": "3a985ac4a2955c59825e0ffe2cc91a25239f9a63",
+    "histogram": {
+      "before": 58249,
+      "after": 9117
+    },
+    "genre_boxplot": {
+      "before": 318280,
+      "after": 11474
+    }
+  }
+}

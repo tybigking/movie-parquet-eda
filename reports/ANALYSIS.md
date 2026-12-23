@@ -1,6 +1,6 @@
 # 探索性分析与榜单报告
 
-数据版本：`2b63a923d7011ce1`。完整交互图见 [analysis.html](analysis.html)，聚合明细见 [tables](tables)。
+数据版本：`bb3bf0f543a0907f`。完整交互图见 [analysis.html](analysis.html)，聚合明细见 [tables](tables)。
 
 默认已上映范围共 4,795 部，其中 4,733 部有有效评分。
 

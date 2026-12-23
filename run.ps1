@@ -1,15 +1,8 @@
 $ErrorActionPreference = "Stop"
-$root = Split-Path -Parent $MyInvocation.MyCommand.Path
-Set-Location $root
-$python = ".\.venv\Scripts\python.exe"
-
-if (-not (Test-Path -LiteralPath $python)) {
-    throw "请先运行 .\setup.ps1 创建环境并安装依赖。"
+Push-Location $PSScriptRoot
+try {
+    if (-not (Test-Path -LiteralPath ".venv\Scripts\python.exe")) { throw "请先运行 .\setup.ps1 创建环境并生成数据。" }
+    if (-not (Test-Path -LiteralPath "artifacts\recommender.joblib")) { throw "请先运行 .\setup.ps1 生成数据和模型。" }
+    & ".\.venv\Scripts\python.exe" -m streamlit run app.py
 }
-
-& $python scripts\prepare_data.py
-if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
-& $python scripts\analyze.py
-if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
-& $python -m pytest
-exit $LASTEXITCODE
+finally { Pop-Location }
